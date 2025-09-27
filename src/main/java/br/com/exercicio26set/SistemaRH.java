@@ -1,4 +1,4 @@
-package br.com.domain;
+package br.com.exercicio26SET;
 
 public class SistemaRH{
     public static void main(String[] args){

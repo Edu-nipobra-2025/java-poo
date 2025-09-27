@@ -1,4 +1,4 @@
-package br.com.domain;
+package br.com.exercicio26SET;
 
 public class Estagiario extends  Funcionario{
 
